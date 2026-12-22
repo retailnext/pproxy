@@ -26,7 +26,7 @@ pycparser==3.12
     # via cffi
 pycryptodome==4.8.0
     # via pproxy
-pylsqpack==1.2.0
+pylsqpack==1.2.1
     # via aioquic
 pyopenssl==26.5.1
     # via aioquic
