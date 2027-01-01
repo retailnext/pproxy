@@ -18,7 +18,7 @@ cryptography==51.0.1
     #   asyncssh
 pproxy[accelerated,quic,sshtunnel]==2.7.9
     # via -r requirements.in
-pycparser==3.12
+pycparser==3.13
     # via cffi
 pycryptodome==4.8.1
     # via pproxy
